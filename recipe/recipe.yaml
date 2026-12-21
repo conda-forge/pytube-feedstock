@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pytube
-  version: "15.0.0"
+  version: "16.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pytube-${{ version }}.tar.gz
-  sha256: 076052efe76f390dfa24b1194ff821d4e86c17d41cb5562f3a276a8bcbfc9d1d
+  sha256: 51996187c702ba4919bc216227f45eebbca4b4c4298839ca92ebc59a680f1554
 
 build:
-  number: 2
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
   python:
@@ -34,7 +34,9 @@ tests:
         - pytube
         - pytube.contrib
       pip_check: true
-      python_version: ${{ python_min }}
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
   - requirements:
       run:
         - pip
