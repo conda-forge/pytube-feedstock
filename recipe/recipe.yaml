@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pytube
-  version: "16.2.1"
+  version: "17.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pytube-${{ version }}.tar.gz
-  sha256: b2823b705354a43276b2bbdcef3f6a20bdb16fafada4f9ed1bbb5034d81f61ba
+  sha256: 199874a7b5304909464ec48e0eb779887e8182cf38096cfba03c48f0767b1b32
 
 build:
   number: 0
